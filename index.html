@@ -1,27 +1,69 @@
-
-<!-- Ultimate Game Stash file--> 
-<!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
-<base href="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/moto2/">
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta http-equiv="x-ua-compatible" content="ie=edge">
-<meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, shrink-to-fit=no" />
-<link rel="stylesheet" href="./assets/css/app.css" type="text/css" />
-<title>Moto X3M 2 Unblocked</title>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <base href="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/moto2/">
+  <meta charset="utf-8" />
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no" />
+  <title>Moto X3M 2</title>
+  <link rel="stylesheet" href="./assets/css/app.css" type="text/css" />
+  <style>
+    html, body {
+      width: 100vw;
+      height: 100vh;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #000000;
+      -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+      -webkit-touch-callout: none;
+      -webkit-text-size-adjust: none;
+      -webkit-user-select: none;
+    }
+
+    #content {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      width: 720px;
+      height: 480px;
+      margin-left: -360px;
+      margin-top: -240px;
+      transform-origin: center center;
+    }
+
+    #content canvas {
+      width: 720px !important;
+      height: 480px !important;
+      margin: 0 !important;
+      display: block !important;
+    }
+  </style>
 </head>
 <body>
-<div id="content"></div>
-<div id="orientation"></div>
-<div id="loader">Loading ...</div>
-<script type="text/javascript" src="./assets/box2dweb/nape.min.js">
-        var nape ="./assets/box2dweb/nape.min.js";
-    </script>
-<script type="text/javascript" src="./assets/box2dweb/nape-debug-draw.min.js"></script>
-<script type="text/javascript" src="./assets/box2dweb/jquery-3.1.1.min.js"></script>
-<script type="text/javascript" src="./assets/box2dweb/easeljs-0.8.2.combined.js"></script>
-<script type="text/javascript" src="./assets/box2dweb/bluebird.min.js"></script>
-<script type="text/javascript" src="./motox3m2.min.js?1489d20b164b3a2d04c4"></script>
+  <div id="content"></div>
+  <div id="orientation"></div>
+  <div id="loader">Loading ...</div>
+
+  <script type="text/javascript" src="./assets/box2dweb/nape.min.js">
+    var nape = "./assets/box2dweb/nape.min.js";
+  </script>
+  <script type="text/javascript" src="./assets/box2dweb/nape-debug-draw.min.js"></script>
+  <script type="text/javascript" src="./assets/box2dweb/jquery-3.1.1.min.js"></script>
+  <script type="text/javascript" src="./assets/box2dweb/easeljs-0.8.2.combined.js"></script>
+  <script type="text/javascript" src="./assets/box2dweb/bluebird.min.js"></script>
+  <script type="text/javascript" src="./motox3m2.min.js?1489d20b164b3a2d04c4"></script>
+
+  <script>
+    function scaleGame() {
+      const content = document.getElementById('content');
+      if (!content) return;
+      const scale = Math.min(window.innerWidth / 720, window.innerHeight / 480);
+      content.style.transform = `scale(${scale})`;
+    }
+
+    scaleGame();
+    window.addEventListener('resize', scaleGame);
+  </script>
 </body>
 </html>
